@@ -1,0 +1,260 @@
+
+.home {
+    background-image: url(img7.jpg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 100vh;
+    width: 100%;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.logo h2 {
+  font-size: 35px;
+  font-family: 'Playfair Display', serif;
+  font-weight: bold;
+  color: #d4af37; 
+  letter-spacing: 3px;
+  
+}
+a{
+    text-decoration: none;
+}
+
+.logo h2 span {
+  color: #fff;
+  font-size: 40px;
+  letter-spacing: 5px;
+  display: block;
+  margin-top: 5px;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5), 0px 0px 10px #ffcc00;
+}
+
+.logo h2::after {
+  content: "";
+  position: absolute;
+  width: 0;
+  height: 3px;
+  background: orange;
+  left: 0;
+  bottom: -5px;
+  transition: 0.4s;
+}
+.logo h2:hover::after {
+  width: 100%;
+}
+
+header {
+    width: 100%;
+    
+    background-color: rgb(108 108 108 / 14%);
+    position: sticky;
+    top: 0; 
+    left: 0;
+    z-index: 1000;
+    padding: 10px 0;
+}
+header nav{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 100%;
+  padding:0 40px;
+  margin:0 auto;
+  height: 100px;
+}
+
+header nav ul {
+    display: flex;
+    list-style: none;
+    flex-wrap: wrap;
+    gap: 40px;
+}
+
+header nav ul li {
+    margin-left: 15px;
+}
+
+header nav ul li a {
+    text-decoration: none;
+    color:whitesmoke;
+    font-size: 15px;
+    transition: 0.3s;
+    font-family: sans-serif;
+    display:inline-block;
+}
+
+header nav ul li a:hover {
+    color: #ffcc00;
+    transition-duration: 0.5s;
+    font-size: 120%;
+
+}
+
+
+
+/* .logo-text h2 {
+  font-size: 22px;
+  font-family: 'Playfair Display', serif;
+  font-weight: bold;
+  color: #d4af37; 
+  letter-spacing: 3px;
+}
+
+.logo-text h2 span {
+  color: #fff;
+  font-size: 18px;
+  letter-spacing: 5px;
+  display: block;
+  margin-top: 5px;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5), 0px 0px 10px #ffcc00;
+}
+
+.logo-text h2::after {
+  content: "";
+  position: absolute;
+  width: 0;
+  height: 3px;
+  background: orange;
+  left: 0;
+  bottom: -5px;
+  transition: 0.4s;
+}
+.logo-text h2:hover::after {
+  width: 100%;
+}
+
+header {
+width: 100%;
+    background-color: rgb(108 108 108 / 14%);
+    position: fixed;
+    top: 0; 
+    left: 0;
+    z-index: 1000;
+    padding: 10px 0;
+}
+header nav{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1200px;
+}
+
+header nav ul {
+    display: flex;
+    list-style: none;
+    flex-wrap: wrap;
+    gap: 40px;
+}
+
+header nav ul li {
+    margin-left: 15px;
+}
+
+header nav ul li a {
+    text-decoration: none;
+    color: white;
+    font-size: 15px;
+    transition: 0.3s;
+    font-family: sans-serif;
+}
+
+header nav ul li a:hover {
+    color: #ffcc00;
+    transition-duration: 0.5s;
+    font-size: 120%;
+
+} */
+.main-content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end; /* دي هتخلي الكلام ينزل لتحت خالص */
+    align-items: center;
+    text-align: center;
+    color: white;
+    padding-bottom: 80px; /* مسافة من تحت عشان ميبقاش لازق في طرف الشاشة */
+    height: calc(80vh - 80px);
+}
+
+.main-content h1 {
+    font-size: 60px;
+    font-family: serif;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+    text-shadow: 2px 2px 8px rgba(0,0,0,0.7); /* عشان يبان فوق الشمس */
+}
+
+.main-content p {
+    font-size: 20px;
+    margin-bottom: 30px;
+    max-width: 600px;
+
+}
+
+/* 3. تنسيق الزراير */
+.btns {
+    display: flex;
+    gap: 15px;
+}
+
+.btn-gold {
+    background-color: gold;
+    color: black;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn-outline {
+    border: 2px solid white;
+    color: white;
+    padding: 10px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.btn-gold:hover { background-color: white; }
+.btn-outline:hover { background-color: white; color: black; }
+
+
+
+@media (max-width: 992px) {
+    header {
+        padding: 5px 0;
+    }
+
+    header nav {
+        flex-direction: row; 
+        justify-content: space-between;
+        padding: 0 5px;
+    }
+
+    header nav ul {
+        gap: 5px;
+        justify-content: flex-end;
+        flex-wrap: wrap; 
+        max-width: 70%; 
+    }
+
+    header nav ul li {
+        margin-left: 5px;
+    }
+
+    header nav ul li a {
+        font-size: 11px;
+        white-space: nowrap;
+    }
+
+    .logo-text h2 {
+        font-size: 14px;
+    }
+}
